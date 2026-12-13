@@ -11,3 +11,9 @@ You can download this addon from: https://www.curseforge.com/wow/addons/auto-equ
 - It respects your class armor type
 - Disabled during combat
 - Disabled while the bank is open
+
+## Support
+
+If this addon has been useful to you, you can say thanks with a coffee! ☕
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/naeriam)
